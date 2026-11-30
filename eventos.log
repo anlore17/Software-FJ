@@ -1,0 +1,50 @@
+2026-11-28 23:55:27,158 - INFO - Sistema Software FJ iniciado.
+2026-11-28 23:57:32,636 - INFO - Sistema Software FJ iniciado.
+2026-11-28 23:57:34,773 - INFO - Sistema cerrado.
+2026-11-29 00:00:00,017 - INFO - Sistema Software FJ iniciado.
+2026-11-29 00:01:26,942 - INFO - Cliente registrado: angela
+2026-11-29 00:06:00,634 - INFO - Sistema Software FJ iniciado.
+2026-11-29 00:13:51,533 - INFO - Sistema Software FJ iniciado.
+2026-11-29 00:15:53,354 - ERROR - El correo no es valido.
+2026-11-29 00:16:49,612 - ERROR - Error en el menu: invalid literal for int() with base 10: ''
+2026-11-29 00:21:51,167 - INFO - Sistema Software FJ iniciado.
+2026-11-29 00:23:32,646 - INFO - Cliente registrado: sofia reyes
+2026-11-29 00:26:20,199 - INFO - Servicio registrado: sala de reuniones
+2026-11-29 00:29:32,887 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:29:38,142 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:29:39,134 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:29:40,608 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:29:40,864 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:29:41,108 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:29:41,330 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:29:54,760 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:29:56,438 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:29:57,651 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:31:19,946 - ERROR - Error en el menu: invalid literal for int() with base 10: ''
+2026-11-29 00:31:25,965 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:31:28,611 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/main.py'
+2026-11-29 00:32:54,364 - ERROR - Error en el menu: invalid literal for int() with base 10: ''
+2026-11-29 00:32:54,924 - ERROR - Error en el menu: invalid literal for int() with base 10: ''
+2026-11-29 00:32:55,193 - ERROR - Error en el menu: invalid literal for int() with base 10: ''
+2026-11-29 00:33:00,814 - ERROR - Error en el menu: invalid literal for int() with base 10: 'cd "$env:USERPROFILE\\OneDrive\\Documentos\\Software_FJ"'
+2026-11-29 00:34:30,973 - INFO - Sistema cerrado.
+2026-11-29 00:38:18,333 - INFO - Sistema Software FJ iniciado.
+2026-11-29 00:39:51,799 - INFO - Servicio registrado: sala de reuniones
+2026-11-29 23:19:09,694 - INFO - Sistema Software FJ iniciado.
+2026-11-29 23:20:29,287 - ERROR - Servicio no encontrado.
+2026-11-29 23:25:06,358 - INFO - Cliente registrado: Mariapaz
+2026-11-29 23:26:01,619 - ERROR - invalid literal for int() with base 10: 'Reserva de sala'
+2026-11-29 23:26:55,983 - ERROR - Servicio no encontrado.
+2026-11-29 23:29:31,420 - INFO - Servicio registrado: Sala de reuniones
+2026-11-29 23:31:31,860 - ERROR - Cliente no encontrado.
+2026-11-29 23:35:50,167 - INFO - Reserva 1 creada para Mariapaz
+2026-11-29 23:35:50,167 - INFO - Reserva 1 creada correctamente.
+2026-11-29 23:35:50,171 - INFO - Costo calculado para reserva 1: 100000.0
+2026-11-29 23:38:26,753 - INFO - Costo calculado para reserva 1: 100000.0
+2026-11-29 23:38:26,753 - INFO - Reserva 1 confirmada.
+2026-11-29 23:41:13,357 - ERROR - No se puede cancelar una reserva confirmada.
+2026-11-29 23:43:00,261 - INFO - Reserva 2 creada para Mariapaz
+2026-11-29 23:43:00,262 - INFO - Reserva 2 creada correctamente.
+2026-11-29 23:43:00,262 - INFO - Costo calculado para reserva 2: 100000.0
+2026-11-29 23:43:29,104 - INFO - Reserva 2 cancelada.
+2026-11-29 23:55:18,877 - ERROR - Error en el menu: invalid literal for int() with base 10: 'c:\\Users\\loany\\AppData\\Local\\Programs\\Python\\Python313\\python.exe c:/Users/loany/OneDrive/Documentos/Software_FJ/sistema.py'
